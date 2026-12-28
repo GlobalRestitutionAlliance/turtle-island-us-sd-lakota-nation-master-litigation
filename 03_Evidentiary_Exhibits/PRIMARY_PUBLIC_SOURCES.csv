@@ -1,0 +1,4 @@
+source_id,portal_name,url,type,status,notes
+TURTLE-ISLAN-SRC-001,"US National Archives (NARA RG 75 / RG 11)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+TURTLE-ISLAN-SRC-002,"Treaty texts (US Statutes at Large)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+TURTLE-ISLAN-SRC-003,"South Dakota State Archives",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F

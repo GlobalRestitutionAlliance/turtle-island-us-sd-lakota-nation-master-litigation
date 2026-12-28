@@ -1,0 +1,12 @@
+{
+ "source_id": "LAK-SRC-002",
+ "url": "https://www.govinfo.gov/content/pkg/USREPORTS-448/pdf/USREPORTS-448-371.pdf",
+ "final_url": "https://www.govinfo.gov/content/pkg/USREPORTS-448/pdf/USREPORTS-448-371.pdf",
+ "status": 200,
+ "content_type": "application/pdf",
+ "bytes": 5503556,
+ "sha256": "68485b9d75e1f37213c79a893d027eb7bf6b42a906e898d8916a1b1f42e0eaa6",
+ "captured_at": "2026-12-28T19:52:15Z",
+ "custodian": "GRA Maintainer Council",
+ "authentication": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

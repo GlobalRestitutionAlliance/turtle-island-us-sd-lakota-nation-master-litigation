@@ -3,7 +3,7 @@
 **Planned remote:** `GlobalRestitutionAlliance/turtle-island-us-sd-lakota-nation-master-litigation` — *not yet created; GitHub creation
 requires the workspace TRIPLE AUTHORIZATION protocol (AGENTS.md §2).*
 **Template baseline:** `latam-us-cu-cuba-master-litigation` (Cuba quality bar)
-**Status:** SCAFFOLD (Phases A-C complete; Phases D-I pending) — `Generated: 2026-12-28`
+**Status:** SCAFFOLD (Phases A-C complete; Phase D registry scaffold + Phase F pilot harvest added 2026-12-28; D-I pending) — `Generated: 2026-12-28`
 **Track:** curr | **Naming contract:** v2 (`ops-meta-repo-registry`)
 
 ---

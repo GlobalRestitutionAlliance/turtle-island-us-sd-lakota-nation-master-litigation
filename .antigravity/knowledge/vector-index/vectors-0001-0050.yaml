@@ -1,0 +1,49 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors.
+# Zero asserted content: every vector is PENDING_PRIMARY_SOURCE with a null
+# source hash. Vectors upgrade only via Phase F capture + Phase G citation
+# population under the NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT rule.
+campaign: turtle-island-us-sd-lakota-nation-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+vectors:
+  - vector_id: LAK-VEC-0001
+    title: "Fort Laramie Treaty of 1851 and 1868 Great Sioux Nation treaties (verify texts)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: LAK-VEC-0002
+    title: "1874 Black Hills gold expedition and subsequent annuity pressure (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: LAK-VEC-0003
+    title: "1877 Act of Congress taking the Black Hills without consent (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: LAK-VEC-0004
+    title: "1890 Wounded Knee and Ghost Dance suppression (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: LAK-VEC-0005
+    title: "1980 United States v. Sioux Nation of Indians (Black Hills taking — verify holding)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: LAK-VEC-0006
+    title: "Oceti Sakowin Camp / Standing Rock-era water and treaty-right disputes (verify)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"

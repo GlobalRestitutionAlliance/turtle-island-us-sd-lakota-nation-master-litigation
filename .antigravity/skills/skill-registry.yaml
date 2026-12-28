@@ -1,0 +1,8 @@
+# Skill registry — ACTIVE_SCAFFOLD entries only.
+campaign: turtle-island-us-sd-lakota-nation-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+skills:
+  - id: "supreme-court-remedy-enforcement-protocol"
+    status: ACTIVE_SCAFFOLD
+  - id: "treaty-text-collation-and-statutes-at-large-retrieval"
+    status: ACTIVE_SCAFFOLD

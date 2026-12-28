@@ -12,8 +12,8 @@ encrypted council portal (encrypted repository issues / Council PGP portal).
 **Anonymous Maintainer Signature:** `Global Restitution Alliance Maintainer Council`.
 
 ### 2. Autonomous Legal Agent & Skill Registry
-- **Active Autonomous Agents:** 0 deployed (SCAFFOLD — registry populated in Phase D).
-- **Certified Procedural Skills:** 0 certified (SCAFFOLD — registry populated in Phase D).
+- **Active Autonomous Agents:** 2 registered (ACTIVE_SCAFFOLD — none deployed; see `.antigravity/agents/agent-registry.yaml`).
+- **Registered Procedural Skills:** 2 (ACTIVE_SCAFFOLD — none certified; see `.antigravity/skills/skill-registry.yaml`).
 - Registry files: `.antigravity/agents/agent-registry.yaml`, `.antigravity/skills/skill-registry.yaml`.
 
 ### 3. Evidentiary Standards & Strict Procedural Integrity

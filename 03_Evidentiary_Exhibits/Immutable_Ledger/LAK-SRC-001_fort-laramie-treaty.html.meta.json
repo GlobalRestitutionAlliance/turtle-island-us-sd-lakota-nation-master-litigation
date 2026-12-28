@@ -1,0 +1,12 @@
+{
+ "source_id": "LAK-SRC-001",
+ "url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty",
+ "final_url": "https://www.archives.gov/milestone-documents/fort-laramie-treaty",
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 70779,
+ "sha256": "6499cc2b7c02660528d477a5715ddf97f22165b6615af091c32669646fc588cd",
+ "captured_at": "2026-12-28T19:52:15Z",
+ "custodian": "GRA Maintainer Council",
+ "authentication": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

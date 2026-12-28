@@ -1,0 +1,13 @@
+# Agent registry — ACTIVE_SCAFFOLD entries only. Nothing is 'deployed';
+# each lane awaits Phase F/G source work and Phase H counsel gating.
+campaign: turtle-island-us-sd-lakota-nation-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+agents:
+  - id: "agent-black-hills-takings-enforcement"
+    scope: "Post-judgment enforcement posture after United States v. Sioux Nation of Indians, 448 U.S. 371 (1980): interest accrual on $17.1M principal (1977-), Congressional appropriation pathways, return-vs-compensation debate documentation, tribal-law positions."
+    source_families: ["SCOTUS records", "US Code/Congressional records", "Interior/NARA", "Oceti Sakowin positions (community-sourced)"]
+    status: ACTIVE_SCAFFOLD
+  - id: "agent-fort-laramie-treaty-textualizer"
+    scope: "Treaty-text collation: Fort Laramie 1851/1868 (15 Stat. 635), 1877 Act, 1920 jurisdictional act, 1946 ICCA, 1978 Act; Article II/XII three-fourths cession clause analysis lanes."
+    source_families: ["Statutes at Large", "US Reports", "NARA RG 11/RG 75", "Smithsonian NARA? (secondary context)"]
+    status: ACTIVE_SCAFFOLD

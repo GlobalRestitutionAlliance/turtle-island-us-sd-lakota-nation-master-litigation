@@ -1,4 +1,4 @@
 source_id,portal_name,url,type,status,notes
-TURTLE-ISLAN-SRC-001,"US National Archives (NARA RG 75 / RG 11)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-TURTLE-ISLAN-SRC-002,"Treaty texts (US Statutes at Large)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-TURTLE-ISLAN-SRC-003,"South Dakota State Archives",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+LAK-SRC-001,NARA — Treaty of Fort Laramie (1868) milestone document + full text,https://www.archives.gov/milestone-documents/fort-laramie-treaty,national-archives-page,CAPTURED_OK,LAK-SRC-001_fort-laramie-treaty.html sha256=6499cc2b7c026605… PUBLIC_CAPTURE_UNAUTHENTICATED
+LAK-SRC-002,"US Reports — United States v. Sioux Nation of Indians, 448 U.S. 371 (1980) PDF",https://www.govinfo.gov/content/pkg/USREPORTS-448/pdf/USREPORTS-448-371.pdf,court-report-pdf,CAPTURED_OK,LAK-SRC-002_USREPORTS-448-371.pdf.pdf sha256=68485b9d75e1f372… PUBLIC_CAPTURE_UNAUTHENTICATED
+LAK-SRC-003,"Statutes at Large — Treaty with the Sioux, 15 Stat. 635 (1868) PDF",https://www.govinfo.gov/content/pkg/STATUTE-15/pdf/STATUTE-15-Pg635.pdf,statute-pdf,CAPTURED_OK,LAK-SRC-003_STATUTE-15-Pg635.pdf.pdf sha256=4331a6926395eeee… PUBLIC_CAPTURE_UNAUTHENTICATED
